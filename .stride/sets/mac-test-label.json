@@ -1,0 +1,24 @@
+{
+  "slug": "mac-test-label",
+  "name": "mac-test-label",
+  "createdAt": "2026-11-15T09:44:25.932Z",
+  "updatedAt": "2026-11-15T09:44:25.932Z",
+  "version": 1,
+  "lanes": {
+    "metadata": {
+      "components": [
+        {
+          "type": "CustomLabel",
+          "fullName": "ARM_Sample_Label_One"
+        }
+      ]
+    }
+  },
+  "branch": "feature/mac-test-label",
+  "baseBranch": "main",
+  "description": "0.2.4 validate component-count test",
+  "writtenPaths": [
+    ".stride/sets/mac-test-label.json",
+    "force-app/main/default/labels/CustomLabels.labels-meta.xml"
+  ]
+}
